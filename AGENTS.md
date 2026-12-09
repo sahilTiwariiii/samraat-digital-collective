@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## SDC site architecture
+- Keep the public company experience on `/`; shared brand metadata and the favicon belong in the root route, while page-specific search metadata stays on the home route. This keeps the single-page company site cohesive and avoids duplicate destinations.
